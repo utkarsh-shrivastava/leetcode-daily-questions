@@ -1,0 +1,21 @@
+# Leetcode Daily questions
+
+The LeetCode **Daily Problem**, every day: brute force and optimal solutions in **Python, Java and C++**.
+
+These are the answer key for the **Code & Scale** YouTube Shorts ([@codenscale](https://www.youtube.com/@codenscale)).
+Each Short explains the question with an example, the brute force, the topic, and the optimal idea, then it's
+**your turn**: try to code it yourself first, and come here only if you get stuck.
+
+## Problems
+| Date | # | Problem | Difficulty | Topic | Solutions |
+|---|---|---|---|---|---|
+| 2026-12-14 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | Dynamic Programming | [code](2026/12-14-2088-count-fertile-pyramids-in-a-land) |
+
+## How each folder is laid out
+- `brute.py` · `Brute.java` · `brute.cpp`: the brute force from the video
+- `optimal.py` · `Optimal.java` · `optimal.cpp`: the optimal solution, with comments matching the video's steps
+- `test_*.py`: runs all six on the examples and thousands of random cases and checks they agree
+  (`python3 test_*.py`, needs Python 3, a JDK and g++/clang++)
+- `README.md`: the idea, complexity and links
+
+Each file has the LeetCode `Solution` class, so you can paste it straight into LeetCode.
