@@ -9,6 +9,7 @@ Each Short explains the question with an example, the brute force, the topic, an
 ## Problems
 | Date | # | Problem | Difficulty | Topic | Solutions |
 |---|---|---|---|---|---|
+| 2026-12-15 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Matrix Traversal | [code](2026/12-15-1992-find-all-groups-of-farmland) |
 | 2026-12-14 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | Dynamic Programming | [code](2026/12-14-2088-count-fertile-pyramids-in-a-land) |
 
 ## How each folder is laid out
