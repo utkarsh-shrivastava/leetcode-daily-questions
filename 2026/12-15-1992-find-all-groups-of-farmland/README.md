@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 15, 2026 · **Problem:** https://leetcode.com/problems/find-all-groups-of-farmland/
 **Topic:** Matrix Traversal · Array, Matrix
-**Video:** _(link to the Short)_
+**Video:** https://www.youtube.com/shorts/Sawac-F5lk8
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
