@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 17, 2026 · **Problem:** https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/
 **Topic:** Prefix & Suffix Arrays · Array, Enumeration
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/JMefeqjhzEo
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
