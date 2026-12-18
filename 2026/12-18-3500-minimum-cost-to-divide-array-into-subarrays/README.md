@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 18, 2026 · **Problem:** https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/
 **Topic:** Dynamic Programming · Array, Prefix Sum
-**Video:** (coming soon)
+**Video:** https://www.youtube.com/shorts/zJqxXvCI3sw
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
