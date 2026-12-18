@@ -9,6 +9,7 @@ Each Short explains the question with an example, the brute force, the topic, an
 ## Problems
 | Date | # | Problem | Difficulty | Topic | Solutions |
 |---|---|---|---|---|---|
+| 2026-12-18 | 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | Dynamic Programming | [code](2026/12-18-3500-minimum-cost-to-divide-array-into-subarrays) |
 | 2026-12-17 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | Prefix & Suffix Arrays | [code](2026/12-17-3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | 2026-12-16 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | Prefix & Suffix Arrays | [code](2026/12-16-3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | 2026-12-15 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Matrix Traversal | [code](2026/12-15-1992-find-all-groups-of-farmland) |
