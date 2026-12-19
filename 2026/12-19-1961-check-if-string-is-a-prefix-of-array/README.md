@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 19, 2026 · **Problem:** https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/
 **Topic:** Two Pointers · Array, String
-**Video:** (coming soon)
+**Video:** https://www.youtube.com/shorts/pDFfAJz0WxE
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
