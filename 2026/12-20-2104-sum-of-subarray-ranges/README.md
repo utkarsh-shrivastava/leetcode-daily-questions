@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 20, 2026 · **Problem:** https://leetcode.com/problems/sum-of-subarray-ranges/
 **Topic:** Monotonic Stack · Array, Stack
-**Video:** (coming soon)
+**Video:** https://www.youtube.com/shorts/pTdZ-EeWXOU
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
