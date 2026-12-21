@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 21, 2026 · **Problem:** https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/
 **Topic:** Dynamic Programming · String
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/SzU9-2HdDj4
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
