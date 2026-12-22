@@ -9,6 +9,7 @@ Each Short explains the question with an example, the brute force, the topic, an
 ## Problems
 | Date | # | Problem | Difficulty | Topic | Solutions |
 |---|---|---|---|---|---|
+| 2026-12-22 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | Greedy | [code](2026/12-22-3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | 2026-12-21 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | Dynamic Programming | [code](2026/12-21-2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | 2026-12-20 | 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | Monotonic Stack | [code](2026/12-20-2104-sum-of-subarray-ranges) |
 | 2026-12-19 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | Two Pointers | [code](2026/12-19-1961-check-if-string-is-a-prefix-of-array) |
