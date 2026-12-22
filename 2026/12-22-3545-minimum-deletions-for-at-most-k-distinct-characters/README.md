@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 22, 2026 · **Problem:** https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/
 **Topic:** Greedy · Hash Table, Counting, Sorting
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/3ic0Ahh8VdM
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
