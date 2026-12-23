@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 23, 2026 · **Problem:** https://leetcode.com/problems/total-appeal-of-a-string/
 **Topic:** Dynamic Programming · Hash Table, String
-**Video:** (coming soon)
+**Video:** https://www.youtube.com/shorts/Hl83OC8I4oE
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
