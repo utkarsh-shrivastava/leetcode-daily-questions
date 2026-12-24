@@ -9,6 +9,7 @@ Each Short explains the question with an example, the brute force, the topic, an
 ## Problems
 | Date | # | Problem | Difficulty | Topic | Solutions |
 |---|---|---|---|---|---|
+| 2026-12-24 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | Math | [code](2026/12-24-319-bulb-switcher) |
 | 2026-12-23 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | Dynamic Programming | [code](2026/12-23-2262-total-appeal-of-a-string) |
 | 2026-12-22 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | Greedy | [code](2026/12-22-3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | 2026-12-21 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | Dynamic Programming | [code](2026/12-21-2060-check-if-an-original-string-exists-given-two-encoded-strings) |
