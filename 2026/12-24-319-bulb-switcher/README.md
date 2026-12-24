@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 24, 2026 · **Problem:** https://leetcode.com/problems/bulb-switcher/
 **Topic:** Math · Brainteaser
-**Video:** (coming soon)
+**Video:** https://www.youtube.com/shorts/sGNgd4qenA4
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
