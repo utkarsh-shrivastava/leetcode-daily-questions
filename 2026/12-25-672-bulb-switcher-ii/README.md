@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 25, 2026 · **Problem:** https://leetcode.com/problems/bulb-switcher-ii/
 **Topic:** Bit Manipulation · Math, Bitmask, Simulation
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/-51yDqPClK8
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
