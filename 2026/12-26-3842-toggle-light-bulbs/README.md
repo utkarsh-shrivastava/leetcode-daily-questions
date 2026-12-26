@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 26, 2026 · **Problem:** https://leetcode.com/problems/toggle-light-bulbs/
 **Topic:** Hash Set · Array, Hash Table, Simulation
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/9ulxW0Nn18A
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
