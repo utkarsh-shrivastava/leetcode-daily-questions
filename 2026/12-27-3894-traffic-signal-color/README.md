@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 27, 2026 · **Problem:** https://leetcode.com/problems/traffic-signal-color/
 **Topic:** Range Check · Math, String, Simulation
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/pCv8uIPfWow
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
