@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 28, 2026 · **Problem:** https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/
 **Topic:** Difference Array · Array, Prefix Sum
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/i5FIMJ1qyeU
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
