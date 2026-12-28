@@ -9,6 +9,7 @@ Each Short explains the question with an example, the brute force, the topic, an
 ## Problems
 | Date | # | Problem | Difficulty | Topic | Solutions |
 |---|---|---|---|---|---|
+| 2026-12-28 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | Difference Array | [code](2026/12-28-3964-minimum-lights-to-illuminate-a-road) |
 | 2026-12-27 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | Range Check | [code](2026/12-27-3894-traffic-signal-color) |
 | 2026-12-26 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | Hash Set | [code](2026/12-26-3842-toggle-light-bulbs) |
 | 2026-12-25 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | Bit Manipulation | [code](2026/12-25-672-bulb-switcher-ii) |
