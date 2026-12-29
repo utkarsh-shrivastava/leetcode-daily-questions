@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 29, 2026 · **Problem:** https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/
 **Topic:** Bitmask DP · Graph, Topological Sort, Dynamic Programming
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/W6XNKUI0cgs
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
