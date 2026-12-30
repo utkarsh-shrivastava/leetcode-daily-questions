@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 30, 2026 · **Problem:** https://leetcode.com/problems/kth-distinct-string-in-an-array/
 **Topic:** Hash Map · Array, String, Counting
-**Video:** (coming soon)
+**Video:** https://www.youtube.com/shorts/hY5h8qTgjFk
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
