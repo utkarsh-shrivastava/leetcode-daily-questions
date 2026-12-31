@@ -9,6 +9,7 @@ Each Short explains the question with an example, the brute force, the topic, an
 ## Problems
 | Date | # | Problem | Difficulty | Topic | Solutions |
 |---|---|---|---|---|---|
+| 2026-12-31 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Node Degree | [code](2026/12-31-1791-find-center-of-star-graph) |
 | 2026-12-30 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Hash Map | [code](2026/12-30-2053-kth-distinct-string-in-an-array) |
 | 2026-12-29 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | Bitmask DP | [code](2026/12-29-3530-maximum-profit-from-valid-topological-order-in-dag) |
 | 2026-12-28 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | Difference Array | [code](2026/12-28-3964-minimum-lights-to-illuminate-a-road) |
