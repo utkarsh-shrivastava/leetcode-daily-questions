@@ -2,7 +2,7 @@
 
 **Daily problem:** Dec 31, 2026 · **Problem:** https://leetcode.com/problems/find-center-of-star-graph/
 **Topic:** Node Degree · Graph Theory
-**Video:** (coming soon)
+**Video:** https://www.youtube.com/shorts/yr6m9FrsfJs
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
