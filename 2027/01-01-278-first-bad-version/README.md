@@ -2,7 +2,7 @@
 
 **Daily problem:** Jan 1, 2027 · **Problem:** https://leetcode.com/problems/first-bad-version/
 **Topic:** Binary Search · Interactive
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/u3zS3FRkpKs
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
