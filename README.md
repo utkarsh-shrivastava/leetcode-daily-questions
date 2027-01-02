@@ -9,6 +9,7 @@ Each Short explains the question with an example, the brute force, the topic, an
 ## Problems
 | Date | # | Problem | Difficulty | Topic | Solutions |
 |---|---|---|---|---|---|
+| 2027-01-02 | 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | Running Maximum | [code](2027/01-02-1796-second-largest-digit-in-a-string) |
 | 2027-01-01 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | [code](2027/01-01-278-first-bad-version) |
 | 2026-12-31 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Node Degree | [code](2026/12-31-1791-find-center-of-star-graph) |
 | 2026-12-30 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Hash Map | [code](2026/12-30-2053-kth-distinct-string-in-an-array) |
