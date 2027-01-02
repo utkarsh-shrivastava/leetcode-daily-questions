@@ -2,7 +2,7 @@
 
 **Daily problem:** Jan 2, 2027 · **Problem:** https://leetcode.com/problems/second-largest-digit-in-a-string/
 **Topic:** Running Maximum (top two) · Hash Table, String
-**Video:** coming soon
+**Video:** https://www.youtube.com/shorts/MR3t5mFP5PM
 
 ## Try it yourself first
 Watch the Short for the idea, then code it before you open these files.
